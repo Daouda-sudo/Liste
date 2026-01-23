@@ -23,10 +23,10 @@ public class Liste {
     }
 
     public String lettura(int indice) {
-        if (indice < 0 || indice >= this.size) {
-            throw new IndexOutOfBoundsException("Indice " + indice + " non valido. Size: " + size);
+        if (indice < 0 || indice >= size) {
+            return null;
         }
-        Nodo temp = this.head;
+        Nodo temp = head;
         for (int i = 0; i < indice; i++) {
             temp = temp.getNext();
         }
